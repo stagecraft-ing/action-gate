@@ -7,6 +7,9 @@ index; `spec-spine lint` checks corpus conformance; `spec-spine couple` is the
 PR-time gate.
 - A changed code path must be accompanied by an authoring edit to a spec that
 owns it, or a `Spec-Drift-Waiver:` line in the PR body.
+- The one mechanical exception: a change whose every path is a dependency
+version move clears without either (`[coupling] auto_waive_dependency_only`
+in `spec-spine.toml`). Any other edit in the same change refuses it.
 - Read derived artifacts only through `spec-spine` subcommands; never parse the
 JSON ad hoc.
 - An `amends` edge is declared once, in the amending spec's frontmatter; the
