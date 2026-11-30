@@ -51,8 +51,9 @@ bypass_prefixes = ["**/README.md"]
 waiver_keyword = "Spec-Drift-Waiver:"
 # A change whose every path is a dependency version move (a manifest's
 # requirement, the lockfile, a workflow's action pin) self-clears. It is
-# fail-closed: any other edit in the same file refuses the waiver, and the
-# supply-chain checks still judge the new version.
+# fail-closed and judged over the whole change: one path that is anything
+# else, or any other edit inside a manifest, refuses the waiver for every
+# path. The supply-chain checks still judge the new version.
 auto_waive_dependency_only = true
 
 [frontmatter]
