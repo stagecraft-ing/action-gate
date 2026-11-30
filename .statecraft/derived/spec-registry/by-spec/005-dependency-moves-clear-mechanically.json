@@ -1,0 +1,58 @@
+{
+  "record": {
+    "created": "2026-11-30",
+    "declaresAcceptance": true,
+    "dependsOn": [
+      "002-statecraft-profile-14"
+    ],
+    "establishes": [
+      {
+        "kind": "file",
+        "path": "standards/spec/contract.md"
+      }
+    ],
+    "id": "005-dependency-moves-clear-mechanically",
+    "implementation": "complete",
+    "obligations": [
+      {
+        "anchor": "3-behavior",
+        "id": "R-1",
+        "kind": "requirement",
+        "text": "spec-spine.toml sets [coupling] auto_waive_dependency_only to true, and the contract names the mechanical exception beside the two ways a changed code path otherwise clears."
+      }
+    ],
+    "refines": [
+      {
+        "aspect": "dependency-only-coupling-waiver",
+        "unit": {
+          "kind": "file",
+          "path": "spec-spine.toml"
+        }
+      }
+    ],
+    "sectionDigests": {
+      "005-a-dependency-version-move-clears-the-coupling-gate-mechanically": "21fcf5ee55fda2f58fa7ef43787187b7a4d6dcddca9dbf5efe09051a184793af",
+      "1-purpose": "c0e32ffe00fa34de36539bb367d54bff59cb55701c0b1d504fcd0fe4c2da09a5",
+      "2-territory": "61d3961768fee968c922b1dcb602173f3fa153a4a43a1ab77ff8e153505bc193",
+      "3-behavior": "15c6e6f538c3c0eb4b467e7a38208364ca45a449de7e011cdb21c1db13bd8f92",
+      "4-out-of-scope": "b972721c977159426aa7e1cb98098a632ec14a0384e898c3a6f07745f7dd3306",
+      "5-resolved-decisions": "fc6fc5924629d266dfc547b3bb4b5cb41666821d3062220c35d4987c297002e9",
+      "verification": "455c2f41e42be1e26a6df96ff58ba55722a49b788fa56b92a0340498532add62"
+    },
+    "sectionHeadings": [
+      "005: A dependency version move clears the coupling gate mechanically",
+      "1. Purpose",
+      "2. Territory",
+      "3. Behavior",
+      "4. Out of scope",
+      "5. Resolved decisions",
+      "Verification"
+    ],
+    "specPath": "specs/005-dependency-moves-clear-mechanically/spec.md",
+    "status": "approved",
+    "summary": "Every file of this workspace is owned by a spec, the root Cargo.toml included, so the coupling gate refuses a dependency version move unless a spec is edited or the owner writes a waiver. Neither says anything: the move changes no behavior a spec states. This spec turns on spec-spine's mechanical, fail-closed waiver for a change that is nothing but dependency version moves, and states the exception in the contract.\n",
+    "title": "A dependency version move clears the coupling gate mechanically"
+  },
+  "shardHash": "60e6485d39b0d3970cf25a15c1fa631e2c0b55a5a5038f982a843e95fc84b562",
+  "specVersion": "1.11.0"
+}
