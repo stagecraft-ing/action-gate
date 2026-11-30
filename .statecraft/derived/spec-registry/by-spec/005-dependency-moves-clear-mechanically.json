@@ -49,10 +49,10 @@
       "Verification"
     ],
     "specPath": "specs/005-dependency-moves-clear-mechanically/spec.md",
-    "status": "draft",
+    "status": "approved",
     "summary": "Every file of this workspace is owned by a spec, the root Cargo.toml included, so the coupling gate refuses a dependency version move unless a spec is edited or the owner writes a waiver. Neither says anything: the move changes no behavior a spec states. This spec turns on spec-spine's mechanical, fail-closed waiver for a change that is nothing but dependency version moves, and states the exception in the contract.\n",
     "title": "A dependency version move clears the coupling gate mechanically"
   },
-  "shardHash": "f2c1f2c06af3995746fc982d155836f2458f7ba7d3d830d77e38493305378921",
+  "shardHash": "60e6485d39b0d3970cf25a15c1fa631e2c0b55a5a5038f982a843e95fc84b562",
   "specVersion": "1.11.0"
 }

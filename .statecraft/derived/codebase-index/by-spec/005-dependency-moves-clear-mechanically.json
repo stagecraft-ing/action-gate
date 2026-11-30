@@ -42,8 +42,8 @@
       }
     ],
     "specId": "005-dependency-moves-clear-mechanically",
-    "specStatus": "draft"
+    "specStatus": "approved"
   },
   "schemaVersion": "1.3.0",
-  "shardHash": "f2c1f2c06af3995746fc982d155836f2458f7ba7d3d830d77e38493305378921"
+  "shardHash": "60e6485d39b0d3970cf25a15c1fa631e2c0b55a5a5038f982a843e95fc84b562"
 }

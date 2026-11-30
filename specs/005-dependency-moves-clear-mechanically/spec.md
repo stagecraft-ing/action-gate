@@ -1,7 +1,7 @@
 ---
 id: "005-dependency-moves-clear-mechanically"
 title: "A dependency version move clears the coupling gate mechanically"
-status: draft
+status: approved
 implementation: complete
 created: "2026-11-30"
 summary: >
