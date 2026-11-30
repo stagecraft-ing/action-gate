@@ -15,8 +15,9 @@ depends_on:
   - "002-statecraft-profile-14"
 establishes:
   - "standards/spec/contract.md"
-references:
-  - { unit: { kind: file, path: "spec-spine.toml" }, role: "carries the setting" }
+refines:
+  - aspect: "dependency-only-coupling-waiver"
+    unit: "spec-spine.toml"
 obligations:
   - id: "R-1"
     kind: requirement

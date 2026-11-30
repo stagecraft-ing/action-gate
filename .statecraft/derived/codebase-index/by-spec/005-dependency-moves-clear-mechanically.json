@@ -5,6 +5,10 @@
     ],
     "implementingPaths": [
       {
+        "path": "spec-spine.toml",
+        "source": "spec-edge"
+      },
+      {
         "path": "standards/spec/contract.md",
         "source": "spec-edge"
       }
@@ -29,8 +33,8 @@
             "file": "spec-spine.toml"
           }
         ],
-        "ownership": false,
-        "sourceField": "references",
+        "ownership": true,
+        "sourceField": "refines",
         "unit": {
           "kind": "file",
           "path": "spec-spine.toml"
@@ -41,5 +45,5 @@
     "specStatus": "draft"
   },
   "schemaVersion": "1.3.0",
-  "shardHash": "9510141f5e304782fbc6dad52dcfb5d2b27325c9eab94a6388314e572f51254c"
+  "shardHash": "f2c1f2c06af3995746fc982d155836f2458f7ba7d3d830d77e38493305378921"
 }

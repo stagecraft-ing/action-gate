@@ -21,9 +21,9 @@
         "text": "spec-spine.toml sets [coupling] auto_waive_dependency_only to true, and the contract names the mechanical exception beside the two ways a changed code path otherwise clears."
       }
     ],
-    "references": [
+    "refines": [
       {
-        "role": "carries the setting",
+        "aspect": "dependency-only-coupling-waiver",
         "unit": {
           "kind": "file",
           "path": "spec-spine.toml"
@@ -53,6 +53,6 @@
     "summary": "Every file of this workspace is owned by a spec, the root Cargo.toml included, so the coupling gate refuses a dependency version move unless a spec is edited or the owner writes a waiver. Neither says anything: the move changes no behavior a spec states. This spec turns on spec-spine's mechanical, fail-closed waiver for a change that is nothing but dependency version moves, and states the exception in the contract.\n",
     "title": "A dependency version move clears the coupling gate mechanically"
   },
-  "shardHash": "9510141f5e304782fbc6dad52dcfb5d2b27325c9eab94a6388314e572f51254c",
+  "shardHash": "f2c1f2c06af3995746fc982d155836f2458f7ba7d3d830d77e38493305378921",
   "specVersion": "1.11.0"
 }
