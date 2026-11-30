@@ -1,6 +1,7 @@
 {
   "record": {
     "created": "2026-11-30",
+    "declaresAcceptance": true,
     "dependsOn": [
       "002-statecraft-profile-14"
     ],
@@ -53,5 +54,5 @@
     "title": "A dependency version move clears the coupling gate mechanically"
   },
   "shardHash": "9510141f5e304782fbc6dad52dcfb5d2b27325c9eab94a6388314e572f51254c",
-  "specVersion": "1.10.0"
+  "specVersion": "1.11.0"
 }
