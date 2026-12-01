@@ -24,7 +24,7 @@ hashes exactly as before.
 
 ### Changed
 
-- `sha2` moves from 0.10 to 0.11. It is internal to `sha256_hex` and
+- `sha2` moved from 0.10 to 0.11 in #20, which this release carries. It is internal to `sha256_hex` and
   `Gate::config_hash`, and the digests are unchanged. A consumer already on
   the RustCrypto 0.11 line no longer builds two copies of `sha2` and `digest`.
 
