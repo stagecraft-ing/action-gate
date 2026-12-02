@@ -16,7 +16,7 @@ Documentation only; no crate is released.
   `GateBuilder::closed()` (or `require(id)`). Adds an example contrasting the
   two modes.
 
-## [0.3.1] - unreleased
+## [0.3.1] - 2026-12-01
 
 `action-gate-core` 0.3.1 only; `action-gate-types` stays at 0.1.0 (unchanged,
 not republished). No API or behavior change: every 0.3.0 gate evaluates and
@@ -112,6 +112,7 @@ exact pin.
   its `PolicyBundle` config model is not adopted (checks self-configure). See
   `NOTICE`.
 
+[0.3.1]: https://github.com/statecrafting/action-gate/releases/tag/v0.3.1
 [0.3.0]: https://github.com/statecrafting/action-gate/releases/tag/v0.3.0
 [0.2.0]: https://github.com/statecrafting/action-gate/releases/tag/v0.2.0
 [0.1.0]: https://github.com/statecrafting/action-gate/releases/tag/v0.1.0
