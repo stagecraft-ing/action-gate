@@ -16,6 +16,18 @@ Documentation only; no crate is released.
   `GateBuilder::closed()` (or `require(id)`). Adds an example contrasting the
   two modes.
 
+## [0.3.1] - unreleased
+
+`action-gate-core` 0.3.1 only; `action-gate-types` stays at 0.1.0 (unchanged,
+not republished). No API or behavior change: every 0.3.0 gate evaluates and
+hashes exactly as before.
+
+### Changed
+
+- `sha2` moved from 0.10 to 0.11 in #20, which this release carries. It is internal to `sha256_hex` and
+  `Gate::config_hash`, and the digests are unchanged. A consumer already on
+  the RustCrypto 0.11 line no longer builds two copies of `sha2` and `digest`.
+
 ## [0.3.0] - 2026-10-07
 
 `action-gate-core` 0.3.0 only; `action-gate-types` stays at 0.1.0 (unchanged,
